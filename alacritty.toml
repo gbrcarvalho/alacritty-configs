@@ -1,0 +1,36 @@
+[general]
+import = [
+    "~/.config/alacritty/themes/alacritty-theme/themes/dracula.toml"
+]
+
+[colors]
+    primary.foreground = "#FFFFFF"
+    primary.background = "#303046"
+#    primary.background = "#11121D"
+#    primary.background = "#444B6A"
+    footer_bar = { foreground = "#FFFFFF", background = "#444B6A"}
+
+[cursor]
+    style = { shape = "Underline", blinking = "Always" }
+    blink_interval = 250
+    thickness = 0.2
+
+
+[keyboard]
+    bindings = [
+        { key = "Return", mods = "Control | Shift", action = "SpawnNewInstance" },
+        { key = "Super", action = "None" }
+    ]
+
+
+[font]
+    normal = { family = "Monospace", style = "Regular" }
+    bold = { family = "Monospace", style = "Bold" }
+    italic = { family = "Monospace", style = "Italic" }
+    bold_italic = { family = "Monospace", style = "Bold Italic" }
+    size = 12
+
+[window]
+    decorations = "Full"
+    opacity = 0.75
+
